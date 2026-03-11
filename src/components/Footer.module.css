@@ -1,0 +1,86 @@
+.footer {
+    padding: 40px 0;
+    background: var(--bg-secondary);
+    border-top: 1px solid var(--border-light);
+}
+
+.inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.logo {
+    font-family: var(--font-display);
+    font-size: 1.2rem;
+    font-weight: 800;
+    color: var(--text-primary);
+}
+
+.copyright {
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+}
+
+.techBadge {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 16px;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid var(--border-subtle);
+    border-radius: 100px;
+    font-size: 0.8rem;
+}
+
+.builtText {
+    color: var(--text-tertiary);
+}
+
+.techIcon {
+    color: #fff;
+    font-size: 0.9em;
+}
+
+.techText {
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+.links {
+    display: flex;
+    gap: 24px;
+}
+
+.links a {
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: var(--text-secondary);
+    transition: color 0.2s;
+}
+
+.links a:hover {
+    color: var(--accent);
+}
+
+/* ── Responsive ── */
+@media (max-width: 768px) {
+    .inner {
+        flex-direction: column;
+        text-align: center;
+        gap: 24px;
+    }
+
+    .brand {
+        flex-direction: column;
+        gap: 8px;
+    }
+}

@@ -1,0 +1,300 @@
+.hero {
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    padding: 100px 0 60px;
+}
+
+/* Grid overlay */
+.gridOverlay {
+    position: absolute;
+    inset: 0;
+    background-image:
+        linear-gradient(rgba(255, 255, 255, 0.015) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.015) 1px, transparent 1px);
+    background-size: 60px 60px;
+    mask-image: radial-gradient(ellipse 70% 60% at 50% 40%, black 30%, transparent 70%);
+    -webkit-mask-image: radial-gradient(ellipse 70% 60% at 50% 40%, black 30%, transparent 70%);
+    z-index: 0;
+    pointer-events: none;
+}
+
+.content {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* ── Text Block ── */
+.textBlock {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+}
+
+.greeting {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 1rem;
+    color: var(--text-secondary);
+    font-weight: 500;
+}
+
+.wave {
+    display: inline-block;
+    font-size: 1.4rem;
+    animation: float 3s ease-in-out infinite;
+}
+
+.name {
+    font-family: var(--font-display);
+    font-size: clamp(3rem, 7vw, 6rem);
+    font-weight: 800;
+    letter-spacing: -0.04em;
+    line-height: 1;
+    color: var(--text-primary);
+}
+
+.nameAccent {
+    background: linear-gradient(135deg, var(--accent), var(--accent-light));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.roleWrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+}
+
+.roleLine {
+    width: 40px;
+    height: 2px;
+    background: var(--accent);
+    border-radius: 1px;
+    flex-shrink: 0;
+}
+
+.role {
+    font-family: var(--font-display);
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--text-primary);
+    letter-spacing: 0.01em;
+}
+
+.tagline {
+    font-size: 1.02rem;
+    color: var(--text-secondary);
+    line-height: 1.8;
+    max-width: 520px;
+}
+
+.actions {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    flex-wrap: wrap;
+    padding-top: 8px;
+}
+
+/* ── Socials ── */
+.socials {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    padding-top: 4px;
+}
+
+.socialLink {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid var(--border-subtle);
+    color: var(--text-secondary);
+    transition: all 0.3s;
+}
+
+.socialLink:hover {
+    color: var(--accent);
+    border-color: var(--border-accent);
+    background: var(--accent-glow);
+    transform: translateY(-3px);
+}
+
+/* ── Terminal Card ── */
+.terminal {
+    background: rgba(10, 10, 18, 0.9);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    box-shadow: var(--shadow-card), 0 0 60px rgba(13, 166, 242, 0.05);
+}
+
+.terminalHeader {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 14px 18px;
+    background: rgba(255, 255, 255, 0.02);
+    border-bottom: 1px solid var(--border-subtle);
+}
+
+.terminalDots {
+    display: flex;
+    gap: 8px;
+}
+
+.terminalDots span {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+}
+
+.terminalTitle {
+    font-size: 0.78rem;
+    color: var(--text-tertiary);
+    font-family: 'DM Mono', 'SF Mono', 'Fira Code', monospace;
+}
+
+.terminalBody {
+    padding: 24px;
+    font-family: 'DM Mono', 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.88rem;
+    line-height: 1.9;
+    white-space: pre;
+    color: var(--text-secondary);
+    overflow-x: auto;
+}
+
+.codeComment {
+    color: var(--text-tertiary);
+    font-style: italic;
+}
+
+.codeKeyword {
+    color: #c792ea;
+}
+
+.codeClass {
+    color: #ffcb6b;
+}
+
+.codeFunc {
+    color: #82aaff;
+}
+
+.codeString {
+    color: #c3e88d;
+}
+
+.codeCursor {
+    color: var(--accent);
+    animation: blink 1s step-end infinite;
+}
+
+/* ── Scroll Indicator ── */
+.scrollIndicator {
+    position: absolute;
+    bottom: 40px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    z-index: 1;
+}
+
+.scrollIndicator span {
+    font-size: 0.72rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--text-tertiary);
+}
+
+.scrollLine {
+    width: 1px;
+    height: 40px;
+    background: var(--border-light);
+    position: relative;
+    overflow: hidden;
+}
+
+.scrollDot {
+    width: 3px;
+    height: 10px;
+    background: var(--accent);
+    border-radius: 2px;
+    position: absolute;
+    left: -1px;
+    animation: scrollDown 2s ease-in-out infinite;
+}
+
+@keyframes scrollDown {
+    0% {
+        top: -10px;
+        opacity: 0;
+    }
+
+    30% {
+        opacity: 1;
+    }
+
+    100% {
+        top: 40px;
+        opacity: 0;
+    }
+}
+
+/* ── Responsive ── */
+@media (max-width: 1024px) {
+    .content {
+        gap: 40px;
+    }
+
+
+    .terminal {
+        max-width: 500px;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero {
+        padding: 100px 0 80px;
+    }
+
+    .terminal {
+        display: none;
+    }
+
+    .scrollIndicator {
+        bottom: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .actions {
+        flex-direction: column;
+    }
+
+    .actions a {
+        text-align: center;
+        justify-content: center;
+    }
+}

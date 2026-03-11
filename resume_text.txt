@@ -1,0 +1,43 @@
+Snega K
+♂¶ap-¶arker-altErode, Tamil Nadu | /envel⌢pesnegak254@gmail.com | ♂phone+91 9788293322
+/githubgithub.com/Snega254 | /linkedinlinkedin.com/in/snega254 | /codeleetcode.com/u/Snega254
+Career Objective
+Engineering student specializing in Artificial Intelligence and Machine Learning with strong foundations in
+full-stack development. Passionate about building scalable applications and intelligent systems that deliver
+real-world impact.
+Education
+Kongu Engineering College 2023 – 2027
+B.Tech – Artificial Intelligence and Machine Learning
+CGPA: 8.27
+Kongu Kalvi Nilayam Matriculation Higher Secondary School 2022 – 2023
+Higher Secondary Certificate (HSC)
+Percentage: 90.16%
+Skills
+Programming: C, Java, Python
+Web Development: HTML, CSS, JavaScript, React.js
+Backend: Node.js, Express.js
+Databases: MongoDB, MySQL
+Libraries: TensorFlow, Keras, Pandas, NumPy, Scikit-learn, Matplotlib, Tkinter
+Tools: Power BI
+Projects
+Personality Prediction System
+Developed a machine learning model to predict the five core personality traits using classification algorithms such
+as Logistic Regression, SVC, and AdaBoost. Performed model comparison, evaluation, and visualization to identify
+the optimal predictive model.
+Smart Attendance System Using Deep Learning
+Built an automated attendance system using MTCNN for face detection and VGGFace ResNet50 for identity
+classification. Designed a complete face recognition pipeline to enable accurate and seamless attendance marking.
+Face-Based Photo Finder
+Developed a Tkinter-based application to search photos using face similarity across local and Google Drive storage.
+Implemented dlib-based matching and optimized performance.
+Area of Interest
+• Database Management Systems
+• Machine Learning
+• Data Analysis
+• MERN Stack
+Academic Achievement
+3rd Prize – Paper Presentation, Care Connect System, Kongu Engineering College
+Certifications
+• Microsoft Certified: Azure AI Engineer Associate
+• Oracle Certified Professional: Java SE 17 Developer
+
